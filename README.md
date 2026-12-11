@@ -1,38 +1,96 @@
-<h1 align="left">Hi <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" height="30px">, I'm João Victor</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Joaovictor7078&color=blue" alt="Profile views" /> </p>
+# João Victor | Cybersecurity Analyst
 
-- 💬 Ask me about **C, Python, PHP, Javascript, Bash**
+**SOC Analyst | Blue Team | Red Team | Penetration Testing**
 
-- 👨‍💻 More at [linktr.ee](https://linktr.ee/joao_alves.sec)
-<br>
+Cybersecurity professional with hands-on experience in Security Operations Center (SOC), Purple Team activities, and offensive security.
 
-## 🛠 &nbsp;Tech Stack
-<div style="display: inline_block">
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" />
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" />
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg" />
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" />
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img aling="center" alt="joao-Linux" height="30" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-</div>
-<br>
+My professional background combines defensive security operations with offensive security knowledge, providing a broader understanding of threat detection, attack techniques, security monitoring, and incident investigation.
 
-## ⚙️ &nbsp;GitHub Analytics
-<p align="left">
-<img width="530em" src="https://github-readme-stats.vercel.app/api?username=Joaovictor7078&show_icons=true&theme=vision-friendly-dark" alt="Joaovictor7078's stats"/>
-<img width="530em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joaovictor7078&layout=compact&theme=vision-friendly-dark" alt="Joaovictor7078's most languages"/>
-</p>
-<br>
+Currently focused on Security Operations, working with security monitoring, alert analysis, threat investigation, and defensive security practices.
 
-## Contact
-<div> 
-  <a href="https://instagram.com/joao_alves.sec" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:joao.victor.alves.dev@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-045a92221" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="https://twitter.com/JoaoAlves07070" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" terget="_blank"></a>
+I believe that understanding how attacks work is essential to building better detection capabilities and strengthening an organization's security posture.
 
-</div>
+---
+
+## Professional Experience & Technical Background
+
+### Blue Team | Security Operations
+
+- Security event monitoring and alert triage.
+- Log analysis and security incident investigation.
+- SIEM operations and security monitoring.
+- Threat identification and investigation.
+- Incident documentation and escalation.
+- Security event correlation and analysis.
+- MITRE ATT&CK framework for threat classification and investigation.
+
+### Purple Team | Security Validation
+
+- Adversary simulation and controlled attack scenarios.
+- Security control validation.
+- Detection and alert effectiveness assessment.
+- Attack technique analysis and defensive visibility.
+- Collaboration between offensive and defensive security activities.
+
+### Red Team | Offensive Security
+
+- Web application security testing.
+- Vulnerability identification and validation.
+- Reconnaissance and attack surface mapping.
+- Security testing using industry-standard tools.
+- Understanding of exploitation techniques and attacker methodologies.
+
+---
+
+## Technical Skills
+
+| Domain | Technologies & Tools |
+|---|---|
+| SIEM | Wazuh, Elastic / Kibana |
+| Incident Management | TheHive |
+| Security Monitoring | Grafana |
+| Network Security | Nmap |
+| Web Application Security | Burp Suite |
+| Reconnaissance | Nmap, ffuf, Arjun, Kiterunner |
+| Exploitation | Metasploit |
+| Operating Systems | Linux, Windows |
+| Scripting | Python, Bash |
+
+## Security Frameworks & Methodologies
+
+- MITRE ATT&CK
+- Incident Response
+- Threat Hunting
+- Vulnerability Assessment
+- Web Application Security Testing
+- Security Monitoring & Detection
+
+---
+
+## Featured Projects
+
+Here I document practical cybersecurity projects, security investigations, detection engineering experiments, offensive security labs, and technical research.
+
+- **SOC Home Lab** — SIEM deployment, log collection, monitoring, and detection.
+- **Incident Response Lab** — Security event investigation, evidence analysis, and incident documentation.
+- **Detection Engineering** — Detection rules, threat mapping, and security monitoring.
+- **Web Application Security** — Practical vulnerability research and controlled penetration testing.
+
+*Projects are documented as they are developed, with technical methodology, evidence, and findings.*
+
+---
+
+## Areas of Interest
+
+SOC Operations · Blue Team · Purple Team · Red Team · Threat Hunting · Incident Response · Detection Engineering · Penetration Testing
+
+---
+
+## Professional Links
+
+- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- Email: YOUR_PROFESSIONAL_EMAIL
+
+---
+
+**Security is not only about finding vulnerabilities. It is also about understanding attacks, detecting threats, and improving defenses.**
