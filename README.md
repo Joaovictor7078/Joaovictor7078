@@ -89,7 +89,7 @@ SOC Operations · Blue Team · Purple Team · Red Team · Threat Hunting · Inci
 ## Professional Links
 
 - LinkedIn: [Your LinkedIn Profile](www.linkedin.com/in/joão-victor-045a92221)
-- Email: YOUR_PROFESSIONAL_EMAIL
+- Email: joao.victor.alves.dev@gmail.com
 
 ---
 
